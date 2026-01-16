@@ -1,0 +1,12 @@
+name: rnaseq-qc-gated
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - fastqc
+  - multiqc
+  - star
+  - subread

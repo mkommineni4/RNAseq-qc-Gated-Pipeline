@@ -1,0 +1,21 @@
+# Conda / Python
+__pycache__/
+*.pyc
+.env
+.conda/
+
+# Raw sequencing data (DO NOT COMMIT)
+data/raw/
+
+# STAR index (large)
+data/ref/star_index/
+
+# Pipeline outputs
+results/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
